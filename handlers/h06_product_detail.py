@@ -62,7 +62,6 @@ async def from_detail_to_category(callback: CallbackQuery, bot: Bot):
         await bot.delete_message(chat_id=chat_id, message_id=message_id)
     except Exception as e:
         print(f"Сообщение для удаления не найдено,{e}")
-
     categories=db_get_all_categories()
 
     if not categories:
